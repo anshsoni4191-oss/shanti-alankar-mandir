@@ -109,4 +109,9 @@ Shop: Shanti Alankar Mandir
 Address: Ghogha Chatti, Maniyar, Ballia, UP
 Phone: 9838288485
 Email: shantialankarmandir@gmail.com
-
+lib/ 
+backend/ 
+assets/ 
+pubspec.yaml
+README.md 
+.gitignore 
