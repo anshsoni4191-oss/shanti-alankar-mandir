@@ -100,18 +100,3 @@ iOS archive/signing requires macOS and an Apple Developer signing setup. App Sto
 ## App configuration
 
 Shop details are in `lib/main.dart` constants near the top. The banner is `assets/store_banner.png`.
-
-# Shanti Alankar Mandir
-
-Jewellery Shop Mobile App
-
-Shop: Shanti Alankar Mandir
-Address: Ghogha Chatti, Maniyar, Ballia, UP
-Phone: 9838288485
-Email: shantialankarmandir@gmail.com
-lib/ 
-backend/ 
-assets/ 
-pubspec.yaml
-README.md 
-.gitignore 
